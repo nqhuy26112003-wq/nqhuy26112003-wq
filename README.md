@@ -1,16 +1,16 @@
 ## Hi there 👋
 
-<!--
-**nqhuy26112003-wq/nqhuy26112003-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My name is Huy, i prefered to be call by my nickname: kuro. Just a random backend developer from VietNam.
 
-Here are some ideas to get you started:
+## About me
+I graduated with a IT bachelor degree.
+I'm intereseted in Backend Dev, and I'm looking for a job opportunities
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Job stacks
+- PHP
+- Laravel
+- MySQL
+- Git
+
+## Contacts 
+You can contact me through my email here: nqhuy26112003@gmail.com
